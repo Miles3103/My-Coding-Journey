@@ -237,5 +237,3 @@ git commit -m "Add GradeBook terminal grade tracker (C capstone)"
 |---|---|
 | `grade.c` | The program |
 | `check.sh` | Automatic checker |
-| `GradeBook_C_Capstone_Spec.pdf` | The project specification and build guide |
-| `GradeBook_Solution_Guide.pdf` | Part-by-part explanation of the finished code |
