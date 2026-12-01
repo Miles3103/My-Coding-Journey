@@ -2,7 +2,7 @@
  * ============================================================================
  *  File:      grade.c
  *  Project:   GradeBook - Terminal Grade Tracker
- *  Author:    Reference solution (written by Claude, your C mentor)
+ *  Author:    Miles
  *  Date:      2026-12-01
  *
  *  Purpose:   A menu-driven grade tracker for one class. It loads students
