@@ -1,0 +1,10 @@
+[Tue Dec  1 01:02:59 2026] ADD id=1001
+[Tue Dec  1 01:03:38 2026] SCORE id=1001 a=5 v=85.00
+[Tue Dec  1 01:04:05 2026] SCORE id=1001 a=5 v=95.00
+[Tue Dec  1 01:06:50 2026] ADD id=1002
+[Tue Dec  1 01:07:12 2026] SCORE id=1002 a=1 v=95.50
+[Tue Dec  1 01:07:52 2026] SCORE id=1002 a=2 v=85.90
+[Tue Dec  1 01:08:13 2026] SCORE id=1002 a=3 v=99.50
+[Tue Dec  1 01:08:30 2026] SCORE id=1002 a=4 v=77.50
+[Tue Dec  1 01:08:47 2026] SCORE id=1002 a=5 v=89.00
+[Tue Dec  1 01:09:00 2026] SAVE ok
