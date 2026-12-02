@@ -24,3 +24,11 @@ eval_bin
 .env
 .env.*
 !.env.example
+bin/
+*.egg-info/
+dist/
+.ipynb_checkpoints/
+.coverage
+c_books/
+*.pdf
+*.epub
