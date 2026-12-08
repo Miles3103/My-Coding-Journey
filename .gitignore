@@ -33,3 +33,6 @@ c_books/
 *.pdf
 *.epub
 *.html
+
+# Saved web pages (e.g. "Save page as" creates a *_files folder)
+*_files/
