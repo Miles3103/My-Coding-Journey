@@ -1,0 +1,3 @@
+Assembly/*.s linguist-detectable
+Assembly/*.S linguist-detectable
+Assembly/*.asm linguist-detectable

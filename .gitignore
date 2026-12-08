@@ -1,0 +1,35 @@
+# Vim swap files
+*.swp
+*.swo
+*.swn
+.*.swp
+
+# Compiled binaries
+*.o
+a.out
+eval_bin
+
+# macOS
+.DS_Store
+
+# Exam runtime files (don't commit these)
+.level
+.score
+.passed
+.attempts
+.streak
+.best
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+bin/
+*.egg-info/
+dist/
+.ipynb_checkpoints/
+.coverage
+c_books/
+*.pdf
+*.epub
+*.html
